@@ -2673,3 +2673,22 @@ main img {
     }
 
 }
+/* REMOVE GREEN DECORATIVE LINES FROM ABOUT HERO ONLY */
+
+/* Remove the line before the hero label */
+.about-hero-content .about-eyebrow::before {
+    content: none !important;
+    display: none !important;
+}
+
+/* Remove animated horizontal lines */
+.about-hero-content::before,
+.about-hero-content::after {
+    content: none !important;
+    display: none !important;
+}
+
+/* Remove bottom green separators */
+.about-hero-bottom .about-hero-line {
+    display: none !important;
+}
