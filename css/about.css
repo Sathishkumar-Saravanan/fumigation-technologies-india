@@ -2692,3 +2692,75 @@ main img {
 .about-hero-bottom .about-hero-line {
     display: none !important;
 }
+/* =========================================
+   COMMUNITY PARTNER LOGO
+========================================= */
+
+.community-partner {
+    margin-top: 28px;
+    margin-bottom: 26px;
+}
+
+.community-partner-label {
+    display: block;
+    margin-bottom: 12px;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #19469B;
+}
+
+.community-partner-logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #ffffff;
+    border: 1px solid #e3e8ef;
+    border-radius: 12px;
+
+    padding: 12px 20px;
+
+    min-height: 100px;
+    max-width: 340px;
+
+    transition: all 0.3s ease;
+}
+
+.community-partner-logo img {
+    display: block;
+    width: 100%;
+    max-width: 290px;
+    max-height: 105px;
+
+    object-fit: contain;
+}
+
+.community-partner-logo:hover {
+    border-color: #19469B;
+    box-shadow: 0 8px 24px rgba(25, 70, 155, 0.08);
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .community-partner {
+        margin-top: 22px;
+        margin-bottom: 22px;
+    }
+
+    .community-partner-logo {
+        max-width: 100%;
+        padding: 12px 16px;
+    }
+
+    .community-partner-logo img {
+        max-width: 260px;
+    }
+
+}
